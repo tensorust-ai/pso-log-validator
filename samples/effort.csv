@@ -1,0 +1,4 @@
+Start UTC,End UTC,Observer,Start Lat,Start Lon,End Lat,End Lon,Start Heading,End Heading,Start Speed kn,End Speed kn,Beaufort,Visibility km,Glare,Cloud Cover,Impairments,Platform Height m,Equipment
+2026-11-03 12:00:00Z,2026-11-03 14:00:00Z,J. Rivera,27.83001,-90.42010,27.81500,-90.43900,215,215,4.6,4.6,2,10,Low,20,None,18.5,7x50 reticle binoculars
+2026-11-03 14:00:00Z,2026-11-03 16:00:00Z,J. Rivera,27.81500,-90.43900,27.79800,-90.46500,215,214,4.6,4.5,3,10,Moderate,30,None,18.5,7x50 reticle binoculars
+2026-11-03 16:00:00Z,2026-11-03 18:00:00Z,M. Chen,27.79800,-90.46500,27.78100,-90.49000,214,214,4.5,4.5,3,8,Low,40,Vessel traffic,18.5,7x50 reticle binoculars

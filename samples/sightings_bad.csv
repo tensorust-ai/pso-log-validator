@@ -1,0 +1,4 @@
+Sighting ID,Date,Time,Watch Status,Vessel Activity,Observer,Detection Method,Sighting Cue,Latitude,Longitude,Water Depth m,Vessel Heading,Vessel Speed kn,Animal Direction,Species,Species Reliability,Distance m,Distance Method,Count Best,Count Min,Count Max,Cohort,Description,Behavior,CPA m,Source Status,Mitigation Action
+B-1,2026-11-03,14:05,On effort,Data acquisition,J. Rivera,Visual,Blow,27.8,90.44,1820,215,4.6,Parallel,Sperm whale,1,1400,Reticle,1,2,1,adult,whale,dive,1600,Full array,None
+B-2,2026-11-31,16:42,On effort,Data acquisition,,Visual,Splash,127.79,-90.47,1795,400,4.5,Towards,unknown,maybe,700,Reticle,12,10,15,adults,dolphins seen,travel,150,Full array,None
+B-2,2026-11-04,08:00,On effort,Data acquisition,M. Chen,Visual,Blow,27.7,-90.5,,214,fast,Away,Bryde's whale,1,900,Reticle,1,1,1,adult,"Rorqual, three head ridges",Travel,400,Full array,No action
